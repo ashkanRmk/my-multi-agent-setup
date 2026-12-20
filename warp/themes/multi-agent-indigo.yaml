@@ -1,0 +1,26 @@
+name: Multi-Agent Indigo
+accent: '#C79BEA'
+cursor: '#F0D7D0'
+background: '#1A1B2A'
+foreground: '#CDD0E0'
+details: darker
+
+terminal_colors:
+  normal:
+    black: '#3A3B4E'
+    red: '#F07A9C'
+    green: '#94E08F'
+    yellow: '#F5D06A'
+    blue: '#7AA7F7'
+    magenta: '#CBA0F7'
+    cyan: '#86DFD0'
+    white: '#B4B7CB'
+  bright:
+    black: '#75788F'
+    red: '#F58FAC'
+    green: '#A6EBA0'
+    yellow: '#F8DC8C'
+    blue: '#93B8FA'
+    magenta: '#D9B8FA'
+    cyan: '#A0E8DC'
+    white: '#E3E4EF'

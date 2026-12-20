@@ -1,0 +1,40 @@
+{
+  "accounts": [
+    {
+      "id": "claude-personal",
+      "provider": "claude",
+      "label": "Claude Personal",
+      "badge": "PERSONAL",
+      "accent": "#CBA6F7",
+      "badgeBackground": "#38314A",
+      "home": "~/.claude-personal"
+    },
+    {
+      "id": "claude-work",
+      "provider": "claude",
+      "label": "Claude Work",
+      "badge": "WORK",
+      "accent": "#D97757",
+      "badgeBackground": "#3E2F2E",
+      "home": "~/.claude-work"
+    },
+    {
+      "id": "codex-personal",
+      "provider": "codex",
+      "label": "Codex Personal",
+      "badge": "PERSONAL",
+      "accent": "#E5E7EB",
+      "badgeBackground": "#343544",
+      "home": "~/.codex-personal"
+    },
+    {
+      "id": "codex-work",
+      "provider": "codex",
+      "label": "Codex Work",
+      "badge": "WORK",
+      "accent": "#86DFD0",
+      "badgeBackground": "#24393A",
+      "home": "~/.codex-work"
+    }
+  ]
+}

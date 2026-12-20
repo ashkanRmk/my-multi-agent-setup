@@ -2,3 +2,7 @@
 .swiftpm/
 .DS_Store
 *.xcuserstate
+
+__pycache__/
+.venv/
+accounts.local.json
